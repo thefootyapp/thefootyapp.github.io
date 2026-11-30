@@ -41,7 +41,7 @@
   <header><p><a href="index.html">The Footy App</a></p></header>
   <main>
     <h1>Privacy policy</h1>
-    <p class="effective">Effective date: 16 November 2026</p>
+    <p class="effective">Effective date: 30 November 2026</p>
 
     <div class="box">
       <p><strong>In short:</strong> The Footy App has no accounts, no analytics and no ads, and it
@@ -49,12 +49,12 @@
     </div>
 
     <h2>Who makes the app</h2>
-    <p>The Footy App is made by GARTH D MC LAUGHLIN. You can contact me at
+    <p>The Footy App is made by Sibbie. You can contact me at
     <a href="mailto:thefootyappemail@gmail.com">thefootyappemail@gmail.com</a>.</p>
 
     <h2>What the app collects</h2>
     <p>The app itself collects nothing: no accounts, no analytics, no ads and no personal
-    information. I don't receive or store any information about you or your device.</p>
+    information. I don't keep any information about you or your device.</p>
     <p>The app doesn't ask for access to your location, contacts, camera, microphone or files.</p>
 
     <h2>What the app stores on your device</h2>
@@ -63,12 +63,17 @@
     deletes it.</p>
 
     <h2>Where the football data comes from</h2>
-    <p>The app downloads public football data (ladder, fixture and scores) from the Squiggle API
-    (api.squiggle.com.au, run by <a href="https://squiggle.com.au">squiggle.com.au</a>) over an
-    encrypted HTTPS connection. Like any request on the internet, each request tells Squiggle your
-    device's IP address, along with a request header that identifies the app. The app sends nothing
-    else about you, and I don't receive this information. Squiggle is an independent service with
-    its own practices.</p>
+    <p>The app downloads public football data (ladder, fixture and scores) from The Footy App's own
+    server at api.thefootyapp.au, over an encrypted HTTPS connection. That server gets the data from
+    the Squiggle API (<a href="https://squiggle.com.au">squiggle.com.au</a>) and keeps a short-lived
+    copy of it, so your device never connects to Squiggle directly.</p>
+    <p>Like any request on the internet, each request tells the server your device's IP address,
+    along with a header that identifies the app. The server uses this only to send the data back.
+    Its code doesn't read, log or store IP addresses or any other information about you or your
+    device, and request logging is turned off.</p>
+    <p>The server runs on Cloudflare, which delivers the requests and may briefly process IP
+    addresses to operate and protect its network, under
+    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's own privacy policy</a>.</p>
 
     <h2>Children</h2>
     <p>The app is not directed at children under 13.</p>
